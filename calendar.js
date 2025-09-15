@@ -237,7 +237,7 @@ export var calendar = {
       * @trans ['正','一','二','三','四','五','六','七','八','九','十','冬','腊']
       * @return Cn string
       */
-    nStr3:["\u6b63","\u4e8c","\u4e09","\u56db","\u4e94","\u516d","\u4e03","\u516b","\u4e5d","\u5341","\u51ac","\u814a"],
+    nStr3:["\u6b63","\u4e00","\u4e8c","\u4e09","\u56db","\u4e94","\u516d","\u4e03","\u516b","\u4e5d","\u5341","\u51ac","\u814a"],
 
     /**
       * 返回农历y年一整年的总天数
@@ -414,10 +414,8 @@ export var calendar = {
             s = '\u521d\u5341'; break;
         case 20:
             s = '\u4e8c\u5341'; break;
-            break;
         case 30:
             s = '\u4e09\u5341'; break;
-            break;
         default :
             s = this.nStr2[Math.floor(d/10)];
             s += this.nStr1[d%10];
@@ -616,7 +614,7 @@ export var calendar = {
         //bugFix 2016-9-25
         //if month is leap, _day use leapDays method
         if(isLeapMonth) {
-            _day = this.leapDays(y,m);
+            _day = this.leapDays(y);
         }
         if(y < 1900 || y > 2100 || d > _day) {return -1;}//参数合法性效验
 
