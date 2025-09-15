@@ -1,0 +1,24 @@
+{
+  "url": "https://www.xiaohongshu.com",
+  "wait_timeout": 10,
+  "scroll_pause_time": 2,
+  "click_delay_min": 1,
+  "click_delay_max": 3,
+  "max_scrolls": 5,
+  "comment_selectors": [
+    "//div[contains(@class, 'comment')]//button[contains(text(), '点赞')]",
+    "//div[contains(@class, 'comment')]//span[contains(@class, 'like')]",
+    "//div[contains(@class, 'comment-item')]//button",
+    "//div[contains(@class, 'comment')]//div[contains(@class, 'action')]//button",
+    "//div[contains(@class, 'interaction')]//button",
+    "//div[contains(@class, 'like-btn')]",
+    "//button[contains(@class, 'like')]",
+    "//span[contains(@class, 'like-count')]"
+  ],
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
+  "headless_mode": false,
+  "window_size": {
+    "width": 1920,
+    "height": 1080
+  }
+}
